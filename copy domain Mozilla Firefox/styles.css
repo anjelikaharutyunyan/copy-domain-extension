@@ -1,0 +1,36 @@
+.easy-copy-popup {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: rgba(33, 33, 33, 0.95);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: system-ui, sans-serif;
+  z-index: 9999;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  animation: fadeInOut 2s ease-in-out;
+  pointer-events: none;
+  backdrop-filter: blur(6px);
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  85% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+}
